@@ -1,0 +1,31 @@
+ {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+#main-header {
+    font-family: 'Arial', sans-serif;
+    color: #4A235A;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 4px solid #BB8FCE;
+}
+
+.external-style-box {
+    padding: 20px;
+    margin: 20px 0;
+    border: 3px double #BB8FCE;
+    background-color: #F4ECF7;
+    border-radius: 8px;
+}
+
+    .external-style-box p strong {
+        color: #C0392B;
+        font-size: 1.1em;
+    }
